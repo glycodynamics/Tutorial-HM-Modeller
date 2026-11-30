@@ -294,7 +294,6 @@ Query     --------------------------------------------------------------------
 Query     ------------------ 
  _consrvd
 
-
 ```
 
 > [!TIP]
@@ -395,10 +394,6 @@ using the [GLYCAM web server](http://www.glycam.org).
 
 This tutorial has been adapted from the MODELLER tutorials. Further details can
 be found in the [MODELLER tutorials](https://salilab.org/modeller/tutorial/).
-
-This workshop is supported by an Institutional Development Award (IDeA) from
-the National Institute of General Medical Sciences of the US National
-Institutes of Health under award number **P20GM130460**.
 
 ---
 
